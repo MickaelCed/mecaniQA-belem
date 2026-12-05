@@ -1,0 +1,303 @@
+{
+  "status": "success",
+  "data": {
+    "groups": [
+      {
+        "name": "iot",
+        "file": "MecaniQA",
+        "folderUid": "eg6b4glolotfka",
+        "rules": [
+          {
+            "state": "inactive",
+            "name": "CPU alta",
+            "query": "rate(process_cpu_seconds_total{job=\"simulador\"}[1m])",
+            "queriedDatasourceUIDs": [
+              "prometheus"
+            ],
+            "duration": 60,
+            "annotations": {
+              "summary": "Núcleos de CPU usados pelo processo Python, por pod."
+            },
+            "alerts": [
+              {
+                "labels": {
+                  "alertname": "CPU alta",
+                  "grafana_folder": "MecaniQA",
+                  "instance": "10.244.0.19:8000",
+                  "job": "simulador"
+                },
+                "annotations": {
+                  "summary": "Núcleos de CPU usados pelo processo Python, por pod."
+                },
+                "state": "Normal",
+                "activeAt": "2026-12-05T01:19:40Z",
+                "value": ""
+              },
+              {
+                "labels": {
+                  "alertname": "CPU alta",
+                  "grafana_folder": "MecaniQA",
+                  "instance": "10.244.0.26:8000",
+                  "job": "simulador"
+                },
+                "annotations": {
+                  "summary": "Núcleos de CPU usados pelo processo Python, por pod."
+                },
+                "state": "Normal",
+                "activeAt": "2026-12-05T01:19:30Z",
+                "value": ""
+              },
+              {
+                "labels": {
+                  "alertname": "CPU alta",
+                  "grafana_folder": "MecaniQA",
+                  "instance": "10.244.0.27:8000",
+                  "job": "simulador"
+                },
+                "annotations": {
+                  "summary": "Núcleos de CPU usados pelo processo Python, por pod."
+                },
+                "state": "Normal",
+                "activeAt": "2026-12-05T01:19:30Z",
+                "value": ""
+              },
+              {
+                "labels": {
+                  "alertname": "CPU alta",
+                  "grafana_folder": "MecaniQA",
+                  "instance": "10.244.0.28:8000",
+                  "job": "simulador"
+                },
+                "annotations": {
+                  "summary": "Núcleos de CPU usados pelo processo Python, por pod."
+                },
+                "state": "Normal",
+                "activeAt": "2026-12-05T01:19:30Z",
+                "value": ""
+              },
+              {
+                "labels": {
+                  "alertname": "CPU alta",
+                  "grafana_folder": "MecaniQA",
+                  "instance": "10.244.0.25:8000",
+                  "job": "simulador"
+                },
+                "annotations": {
+                  "summary": "Núcleos de CPU usados pelo processo Python, por pod."
+                },
+                "state": "Normal",
+                "activeAt": "2026-12-05T01:19:40Z",
+                "value": ""
+              }
+            ],
+            "totals": {
+              "normal": 5
+            },
+            "totalsFiltered": {
+              "normal": 5
+            },
+            "uid": "iot-cpu-alerta",
+            "folderUid": "eg6b4glolotfka",
+            "health": "ok",
+            "type": "alerting",
+            "lastEvaluation": "2026-12-05T01:21:00Z",
+            "evaluationTime": 0.015657768,
+            "isPaused": false,
+            "provenance": "file"
+          },
+          {
+            "state": "inactive",
+            "name": "Memória alta",
+            "query": "max_over_time(process_resident_memory_bytes{job=\"simulador\"}[30s])",
+            "queriedDatasourceUIDs": [
+              "prometheus"
+            ],
+            "duration": 60,
+            "annotations": {
+              "summary": "Pico de memória residente nos últimos 30 segundos, por pod."
+            },
+            "alerts": [
+              {
+                "labels": {
+                  "alertname": "Memória alta",
+                  "grafana_folder": "MecaniQA",
+                  "instance": "10.244.0.25:8000",
+                  "job": "simulador"
+                },
+                "annotations": {
+                  "summary": "Pico de memória residente nos últimos 30 segundos, por pod."
+                },
+                "state": "Normal",
+                "activeAt": "2026-12-05T01:19:30Z",
+                "value": ""
+              },
+              {
+                "labels": {
+                  "alertname": "Memória alta",
+                  "grafana_folder": "MecaniQA",
+                  "instance": "10.244.0.19:8000",
+                  "job": "simulador"
+                },
+                "annotations": {
+                  "summary": "Pico de memória residente nos últimos 30 segundos, por pod."
+                },
+                "state": "Normal",
+                "activeAt": "2026-12-05T01:19:40Z",
+                "value": ""
+              },
+              {
+                "labels": {
+                  "alertname": "Memória alta",
+                  "grafana_folder": "MecaniQA",
+                  "instance": "10.244.0.26:8000",
+                  "job": "simulador"
+                },
+                "annotations": {
+                  "summary": "Pico de memória residente nos últimos 30 segundos, por pod."
+                },
+                "state": "Normal",
+                "activeAt": "2026-12-05T01:19:30Z",
+                "value": ""
+              },
+              {
+                "labels": {
+                  "alertname": "Memória alta",
+                  "grafana_folder": "MecaniQA",
+                  "instance": "10.244.0.27:8000",
+                  "job": "simulador"
+                },
+                "annotations": {
+                  "summary": "Pico de memória residente nos últimos 30 segundos, por pod."
+                },
+                "state": "Normal",
+                "activeAt": "2026-12-05T01:19:30Z",
+                "value": ""
+              },
+              {
+                "labels": {
+                  "alertname": "Memória alta",
+                  "grafana_folder": "MecaniQA",
+                  "instance": "10.244.0.28:8000",
+                  "job": "simulador"
+                },
+                "annotations": {
+                  "summary": "Pico de memória residente nos últimos 30 segundos, por pod."
+                },
+                "state": "Normal",
+                "activeAt": "2026-12-05T01:19:30Z",
+                "value": ""
+              }
+            ],
+            "totals": {
+              "normal": 5
+            },
+            "totalsFiltered": {
+              "normal": 5
+            },
+            "uid": "iot-memoria-alerta",
+            "folderUid": "eg6b4glolotfka",
+            "health": "ok",
+            "type": "alerting",
+            "lastEvaluation": "2026-12-05T01:21:00Z",
+            "evaluationTime": 5.00898618,
+            "isPaused": false,
+            "provenance": "file"
+          },
+          {
+            "state": "inactive",
+            "name": "Erro na aplicação fora da meta",
+            "query": "((100 * sum(rate(iot_leituras_erro_total{job=\"simulador\"}[1m])) / (sum(rate(iot_leituras_erro_total{job=\"simulador\"}[1m])) + sum(rate(iot_leituras_sucesso_total{job=\"simulador\"}[1m])))) and ((sum(rate(iot_leituras_erro_total{job=\"simulador\"}[1m])) + sum(rate(iot_leituras_sucesso_total{job=\"simulador\"}[1m]))) > 0)) and ((sum(rate(iot_leituras_erro_total{job=\"simulador\"}[1m])) + sum(rate(iot_leituras_sucesso_total{job=\"simulador\"}[1m]))) >= 10 / 60)",
+            "queriedDatasourceUIDs": [
+              "prometheus"
+            ],
+            "duration": 60,
+            "annotations": {
+              "summary": "Percentual de leituras com erro no último minuto."
+            },
+            "alerts": [
+              {
+                "labels": {
+                  "alertname": "Erro na aplicação fora da meta",
+                  "grafana_folder": "MecaniQA"
+                },
+                "annotations": {
+                  "datasource_uid": "prometheus",
+                  "ref_id": "A",
+                  "summary": "Percentual de leituras com erro no último minuto."
+                },
+                "state": "Normal (NoData)",
+                "activeAt": "2026-12-05T01:20:00Z",
+                "value": ""
+              }
+            ],
+            "totals": {
+              "normal": 1
+            },
+            "totalsFiltered": {
+              "normal": 1
+            },
+            "uid": "iot-erro-alerta",
+            "folderUid": "eg6b4glolotfka",
+            "health": "ok",
+            "type": "alerting",
+            "lastEvaluation": "2026-12-05T01:21:00Z",
+            "evaluationTime": 2.507859934,
+            "isPaused": false,
+            "provenance": "file"
+          },
+          {
+            "state": "inactive",
+            "name": "Sucesso na aplicação fora da meta",
+            "query": "((100 * sum(rate(iot_leituras_sucesso_total{job=\"simulador\"}[1m])) / (sum(rate(iot_leituras_erro_total{job=\"simulador\"}[1m])) + sum(rate(iot_leituras_sucesso_total{job=\"simulador\"}[1m])))) and ((sum(rate(iot_leituras_erro_total{job=\"simulador\"}[1m])) + sum(rate(iot_leituras_sucesso_total{job=\"simulador\"}[1m]))) > 0)) and ((sum(rate(iot_leituras_erro_total{job=\"simulador\"}[1m])) + sum(rate(iot_leituras_sucesso_total{job=\"simulador\"}[1m]))) >= 10 / 60)",
+            "queriedDatasourceUIDs": [
+              "prometheus"
+            ],
+            "duration": 60,
+            "annotations": {
+              "summary": "Percentual de leituras com sucesso no último minuto."
+            },
+            "alerts": [
+              {
+                "labels": {
+                  "alertname": "Sucesso na aplicação fora da meta",
+                  "grafana_folder": "MecaniQA"
+                },
+                "annotations": {
+                  "datasource_uid": "prometheus",
+                  "ref_id": "A",
+                  "summary": "Percentual de leituras com sucesso no último minuto."
+                },
+                "state": "Normal (NoData)",
+                "activeAt": "2026-12-05T01:20:00Z",
+                "value": ""
+              }
+            ],
+            "totals": {
+              "normal": 1
+            },
+            "totalsFiltered": {
+              "normal": 1
+            },
+            "uid": "iot-sucesso-alerta",
+            "folderUid": "eg6b4glolotfka",
+            "health": "ok",
+            "type": "alerting",
+            "lastEvaluation": "2026-12-05T01:21:00Z",
+            "evaluationTime": 7.509529367,
+            "isPaused": false,
+            "provenance": "file"
+          }
+        ],
+        "totals": {
+          "inactive": 4
+        },
+        "interval": 10,
+        "lastEvaluation": "2026-12-05T01:21:00Z",
+        "evaluationTime": 7.509529367
+      }
+    ],
+    "totals": {
+      "inactive": 4
+    }
+  }
+}

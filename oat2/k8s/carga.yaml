@@ -1,0 +1,16 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: carga-iot
+  namespace: mecaniqa
+spec:
+  backoffLimit: 0
+  activeDeadlineSeconds: 300
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: carga
+          image: mecaniqa-iot:oat2
+          imagePullPolicy: IfNotPresent
+          command: ["python", "-u", "carga.py", "estresse", "240"]

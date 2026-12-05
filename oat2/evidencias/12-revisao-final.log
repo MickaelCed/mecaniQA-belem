@@ -1,0 +1,8 @@
+2026-12-04T22:56:59.8430932-03:00
+branch=oat_2
+notebooks JSON: OK
+python teste_funcional.py: 80 HTTP 200, 10 HTTP 500, total 90
+python teste_funcional.py --sucessos 40 --falhas 10: 40 HTTP 200, 10 HTTP 500, total 50
+HPA final: 1 réplica, CPU 2%, memória 15%
+endpoints: simulador=200, prometheus=200, grafana=200
+dashboards=4 alert_rules=4 prometheus_target=up

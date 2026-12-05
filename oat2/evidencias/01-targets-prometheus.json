@@ -1,0 +1,35 @@
+{
+  "status": "success",
+  "data": {
+    "activeTargets": [
+      {
+        "discoveredLabels": {
+          "__address__": "10.244.0.7:8000",
+          "__meta_dns_name": "simulador-metricas",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_timeout__": "5s",
+          "job": "simulador"
+        },
+        "labels": {
+          "instance": "10.244.0.7:8000",
+          "job": "simulador"
+        },
+        "scrapePool": "simulador",
+        "scrapeUrl": "http://10.244.0.7:8000/metrics",
+        "globalUrl": "http://10.244.0.7:8000/metrics",
+        "lastError": "",
+        "lastScrape": "2026-12-05T00:44:40.532393637Z",
+        "lastScrapeDuration": 0.004072026,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "5s"
+      }
+    ],
+    "droppedTargets": [],
+    "droppedTargetCounts": {
+      "simulador": 0
+    }
+  }
+}

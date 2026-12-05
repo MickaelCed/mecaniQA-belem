@@ -1,0 +1,60 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: simulador
+spec:
+  selector:
+    matchLabels:
+      app: simulador
+  template:
+    metadata:
+      labels:
+        app: simulador
+    spec:
+      containers:
+        - name: simulador
+          image: mecaniqa-iot:oat2
+          imagePullPolicy: IfNotPresent
+          ports:
+            - {name: http, containerPort: 8080}
+            - {name: metrics, containerPort: 8000}
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 3
+            periodSeconds: 5
+            timeoutSeconds: 2
+            failureThreshold: 3
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            timeoutSeconds: 2
+            failureThreshold: 3
+          resources:
+            requests: {cpu: 100m, memory: 96Mi}
+            limits: {cpu: 500m, memory: 512Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: simulador
+spec:
+  selector:
+    app: simulador
+  ports:
+    - {name: http, port: 8080, targetPort: http}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: simulador-metricas
+spec:
+  clusterIP: None
+  selector:
+    app: simulador
+  ports:
+    - {name: metrics, port: 8000, targetPort: metrics}

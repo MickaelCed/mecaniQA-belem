@@ -1,0 +1,89 @@
+Incidente controlado: exclusão de um pod do simulador
+inicio=2026-12-04T22:09:22.6248701-03:00 pod=simulador-7ccf754f94-qxjfw
+pod "simulador-7ccf754f94-qxjfw" deleted
+fim=2026-12-04T22:10:08.2902381-03:00
+health_status=erro sucesso=False
+tempo_recuperacao_segundos=45.67
+meta_RTO=1800s resultado=nao_comprovado
+NAME                         READY   STATUS    RESTARTS   AGE   IP            NODE            NOMINATED NODE   READINESS GATES
+simulador-7ccf754f94-4679b   1/1     Running   0          46s   10.244.0.22   mecaniqa-oat2   <none>           <none>
+simulador-7ccf754f94-r9pj6   1/1     Running   0          15m   10.244.0.19   mecaniqa-oat2   <none>           <none>
+apiVersion: v1
+kind: Endpoints
+metadata:
+  annotations:
+    endpoints.kubernetes.io/last-change-trigger-time: "2026-12-05T01:09:29Z"
+  creationTimestamp: "2026-12-05T00:41:04Z"
+  labels:
+    endpoints.kubernetes.io/managed-by: endpoint-controller
+  name: simulador
+  namespace: mecaniqa
+  resourceVersion: "3136"
+  uid: 2c8e2157-7560-43c7-830d-7dd88f174e20
+subsets:
+- addresses:
+  - ip: 10.244.0.19
+    nodeName: mecaniqa-oat2
+    targetRef:
+      kind: Pod
+      name: simulador-7ccf754f94-r9pj6
+      namespace: mecaniqa
+      uid: 154ab71e-ae6d-4a00-996b-c3a2ec404746
+  - ip: 10.244.0.22
+    nodeName: mecaniqa-oat2
+    targetRef:
+      kind: Pod
+      name: simulador-7ccf754f94-4679b
+      namespace: mecaniqa
+      uid: 1f41f400-d6fe-4def-b32d-7482e3e3b114
+  ports:
+  - name: http
+    port: 8080
+    protocol: TCP
+fim=2026-12-04T22:10:41.7900121-03:00
+health_status=200 sucesso=True
+tempo_recuperacao_segundos=79.17
+meta_RTO=1800s resultado=dentro_da_meta
+NAME                         READY   STATUS    RESTARTS   AGE   IP            NODE            NOMINATED NODE   READINESS GATES
+simulador-7ccf754f94-4679b   1/1     Running   0          80s   10.244.0.22   mecaniqa-oat2   <none>           <none>
+simulador-7ccf754f94-r9pj6   1/1     Running   0          16m   10.244.0.19   mecaniqa-oat2   <none>           <none>
+apiVersion: v1
+kind: Endpoints
+metadata:
+  annotations:
+    endpoints.kubernetes.io/last-change-trigger-time: "2026-12-05T01:09:29Z"
+  creationTimestamp: "2026-12-05T00:41:04Z"
+  labels:
+    endpoints.kubernetes.io/managed-by: endpoint-controller
+  name: simulador
+  namespace: mecaniqa
+  resourceVersion: "3136"
+  uid: 2c8e2157-7560-43c7-830d-7dd88f174e20
+subsets:
+- addresses:
+  - ip: 10.244.0.19
+    nodeName: mecaniqa-oat2
+    targetRef:
+      kind: Pod
+      name: simulador-7ccf754f94-r9pj6
+      namespace: mecaniqa
+      uid: 154ab71e-ae6d-4a00-996b-c3a2ec404746
+  - ip: 10.244.0.22
+    nodeName: mecaniqa-oat2
+    targetRef:
+      kind: Pod
+      name: simulador-7ccf754f94-4679b
+      namespace: mecaniqa
+      uid: 1f41f400-d6fe-4def-b32d-7482e3e3b114
+  ports:
+  - name: http
+    port: 8080
+    protocol: TCP
+
+Segundo ensaio com port-forward ativo
+inicio2=2026-12-04T22:11:00.2970879-03:00 pod2=simulador-7ccf754f94-4679b
+pod "simulador-7ccf754f94-4679b" deleted
+fim2=2026-12-04T22:11:32.6416134-03:00
+health_status2=200 sucesso2=True
+tempo_recuperacao_segundos2=32.34
+meta_RTO=1800s resultado2=dentro_da_meta

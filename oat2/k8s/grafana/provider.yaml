@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: MecaniQA
+    folder: MecaniQA
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards
