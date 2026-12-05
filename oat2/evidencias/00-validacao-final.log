@@ -1,0 +1,4 @@
+branch=oat_2
+python -m py_compile: OK
+kubectl kustomize: OK
+prometheus_target=up dashboards=4 alert_rules=4 hpa_current=1 hpa_desired=1

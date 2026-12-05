@@ -1,0 +1,6 @@
+NAME                          READY   STATUS      RESTARTS   AGE   IP            NODE            NOMINATED NODE   READINESS GATES
+carga-alertas-f2s25           0/1     Completed   0          13m   10.244.0.21   mecaniqa-oat2   <none>           <none>
+carga-iot-j2sph               0/1     Completed   0          20m   10.244.0.16   mecaniqa-oat2   <none>           <none>
+grafana-5d6b994546-w986j      1/1     Running     0          30m   10.244.0.8    mecaniqa-oat2   <none>           <none>
+prometheus-75dc6d9778-cf2jt   1/1     Running     0          33m   10.244.0.5    mecaniqa-oat2   <none>           <none>
+simulador-7ccf754f94-r9pj6    1/1     Running     0          19m   10.244.0.19   mecaniqa-oat2   <none>           <none>

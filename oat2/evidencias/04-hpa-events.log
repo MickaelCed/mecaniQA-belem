@@ -1,0 +1,12 @@
+
+18m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/simulador   invalid metrics (2 invalid out of 2), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+18m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/simulador   failed to get memory utilization: unable to get metrics for resource memory: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+18m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/simulador   failed to get cpu utilization: unable to get metrics for resource cpu: unable to fetch metrics from resource metrics API: the server is currently unable to handle the request (get pods.metrics.k8s.io)
+17m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/simulador   failed to get memory utilization: unable to get metrics for resource memory: no metrics returned from resource metrics API
+17m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/simulador   invalid metrics (2 invalid out of 2), first error is: failed to get cpu resource metric value: failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+17m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/simulador   failed to get cpu utilization: unable to get metrics for resource cpu: no metrics returned from resource metrics API
+13m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/simulador   failed to get cpu utilization: did not receive metrics for targeted pods (pods might be unready)
+7m16s       Normal    SuccessfulRescale              horizontalpodautoscaler/simulador   New size: 1; reason: All metrics below target
+5m31s       Normal    SuccessfulRescale              horizontalpodautoscaler/simulador   New size: 4; reason: memory resource utilization (percentage of request) above target
+5m16s       Normal    SuccessfulRescale              horizontalpodautoscaler/simulador   New size: 5; reason: memory resource utilization (percentage of request) above target
+

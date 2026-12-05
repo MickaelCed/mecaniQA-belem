@@ -1,0 +1,2 @@
+NAME                         READY   STATUS    RESTARTS   AGE   IP            NODE            NOMINATED NODE   READINESS GATES
+simulador-7ccf754f94-r9pj6   1/1     Running   0          19m   10.244.0.19   mecaniqa-oat2   <none>           <none>

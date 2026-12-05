@@ -1,0 +1,96 @@
+[
+  {
+    "id": 1,
+    "uid": "eg6b4glolotfka",
+    "orgId": 1,
+    "title": "MecaniQA",
+    "uri": "db/mecaniqa",
+    "url": "/dashboards/f/eg6b4glolotfka/mecaniqa",
+    "slug": "",
+    "type": "dash-folder",
+    "tags": [],
+    "isStarred": false,
+    "sortMeta": 0,
+    "isDeleted": false
+  },
+  {
+    "id": 2,
+    "uid": "iot-cpu",
+    "orgId": 1,
+    "title": "CPU",
+    "uri": "db/cpu",
+    "url": "/d/iot-cpu/cpu",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "MecaniQA"
+    ],
+    "isStarred": false,
+    "folderId": 1,
+    "folderUid": "eg6b4glolotfka",
+    "folderTitle": "MecaniQA",
+    "folderUrl": "/dashboards/f/eg6b4glolotfka/mecaniqa",
+    "sortMeta": 0,
+    "isDeleted": false
+  },
+  {
+    "id": 3,
+    "uid": "iot-erro",
+    "orgId": 1,
+    "title": "Erro na aplicação",
+    "uri": "db/erro-na-aplicacao",
+    "url": "/d/iot-erro/erro-na-aplicacao",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "MecaniQA"
+    ],
+    "isStarred": false,
+    "folderId": 1,
+    "folderUid": "eg6b4glolotfka",
+    "folderTitle": "MecaniQA",
+    "folderUrl": "/dashboards/f/eg6b4glolotfka/mecaniqa",
+    "sortMeta": 0,
+    "isDeleted": false
+  },
+  {
+    "id": 4,
+    "uid": "iot-memoria",
+    "orgId": 1,
+    "title": "Memória",
+    "uri": "db/memoria",
+    "url": "/d/iot-memoria/memoria",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "MecaniQA"
+    ],
+    "isStarred": false,
+    "folderId": 1,
+    "folderUid": "eg6b4glolotfka",
+    "folderTitle": "MecaniQA",
+    "folderUrl": "/dashboards/f/eg6b4glolotfka/mecaniqa",
+    "sortMeta": 0,
+    "isDeleted": false
+  },
+  {
+    "id": 5,
+    "uid": "iot-sucesso",
+    "orgId": 1,
+    "title": "Sucesso na aplicação",
+    "uri": "db/sucesso-na-aplicacao",
+    "url": "/d/iot-sucesso/sucesso-na-aplicacao",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "MecaniQA"
+    ],
+    "isStarred": false,
+    "folderId": 1,
+    "folderUid": "eg6b4glolotfka",
+    "folderTitle": "MecaniQA",
+    "folderUrl": "/dashboards/f/eg6b4glolotfka/mecaniqa",
+    "sortMeta": 0,
+    "isDeleted": false
+  }
+]

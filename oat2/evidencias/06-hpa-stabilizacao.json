@@ -1,0 +1,128 @@
+[
+  {
+    "time": "2026-12-04T21:48:13.9018707-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"type\":\"\"},{\"type\":\"\"}]"
+  },
+  {
+    "time": "2026-12-04T21:48:24.3534503-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"type\":\"\"},{\"type\":\"\"}]"
+  },
+  {
+    "time": "2026-12-04T21:48:34.7568397-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"type\":\"\"},{\"type\":\"\"}]"
+  },
+  {
+    "time": "2026-12-04T21:48:45.1395037-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"type\":\"\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14808Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:48:55.5281026-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"type\":\"\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14808Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:49:05.8954596-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"type\":\"\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14808Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:49:16.3405028-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"type\":\"\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14808Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:49:26.7097704-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"type\":\"\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14808Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:49:36.9880711-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"resource\":{\"current\":\"@{averageUtilization=2; averageValue=2m}\",\"name\":\"cpu\"},\"type\":\"Resource\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14832Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:49:47.3137941-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"resource\":{\"current\":\"@{averageUtilization=2; averageValue=2m}\",\"name\":\"cpu\"},\"type\":\"Resource\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14832Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:49:57.6151718-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"resource\":{\"current\":\"@{averageUtilization=2; averageValue=2m}\",\"name\":\"cpu\"},\"type\":\"Resource\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14832Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:50:08.0029119-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"resource\":{\"current\":\"@{averageUtilization=2; averageValue=2m}\",\"name\":\"cpu\"},\"type\":\"Resource\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14832Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:50:18.3659443-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"resource\":{\"current\":\"@{averageUtilization=2; averageValue=2m}\",\"name\":\"cpu\"},\"type\":\"Resource\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14832Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:50:28.8522017-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"resource\":{\"current\":\"@{averageUtilization=2; averageValue=2m}\",\"name\":\"cpu\"},\"type\":\"Resource\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14832Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:50:39.3172436-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"resource\":{\"current\":\"@{averageUtilization=2; averageValue=2m}\",\"name\":\"cpu\"},\"type\":\"Resource\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14817Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:50:49.6749855-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"resource\":{\"current\":\"@{averageUtilization=2; averageValue=2m}\",\"name\":\"cpu\"},\"type\":\"Resource\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14817Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:51:00.0304500-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"resource\":{\"current\":\"@{averageUtilization=2; averageValue=2m}\",\"name\":\"cpu\"},\"type\":\"Resource\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14817Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  },
+  {
+    "time": "2026-12-04T21:51:10.4310599-03:00",
+    "current": 4,
+    "desired": 4,
+    "ready": 4,
+    "metrics": "[{\"resource\":{\"current\":\"@{averageUtilization=2; averageValue=2m}\",\"name\":\"cpu\"},\"type\":\"Resource\"},{\"resource\":{\"current\":\"@{averageUtilization=15; averageValue=14817Ki}\",\"name\":\"memory\"},\"type\":\"Resource\"}]"
+  }
+]

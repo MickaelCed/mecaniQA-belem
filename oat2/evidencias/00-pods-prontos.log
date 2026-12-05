@@ -1,0 +1,4 @@
+NAME                          READY   STATUS    RESTARTS      AGE     IP           NODE            NOMINATED NODE   READINESS GATES
+grafana-7c5b577489-rm878      0/1     Error     1 (34s ago)   2m32s   10.244.0.4   mecaniqa-oat2   <none>           <none>
+prometheus-75dc6d9778-cf2jt   1/1     Running   0             2m32s   10.244.0.5   mecaniqa-oat2   <none>           <none>
+simulador-64ddcdd9f8-kp7ml    1/1     Running   0             18s     10.244.0.7   mecaniqa-oat2   <none>           <none>

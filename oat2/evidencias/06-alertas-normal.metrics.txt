@@ -1,0 +1,9 @@
+grafana_alerting_active_alerts 0
+grafana_alerting_alerts{state="alerting"} 0
+grafana_alerting_alerts{state="error"} 0
+grafana_alerting_alerts{state="nodata"} 0
+grafana_alerting_alerts{state="normal"} 4
+grafana_alerting_alerts{state="pending"} 0
+grafana_alerting_alerts{state="recovering"} 0
+grafana_alerting_alerts_received_total{org="1",status="firing"} 77
+grafana_alerting_alerts_received_total{org="1",status="resolved"} 170

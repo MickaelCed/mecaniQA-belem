@@ -1,0 +1,9 @@
+Observação real da API /metrics do Grafana durante o Job de estresse (04/12/2026, 21:56, horário local):
+
+grafana_alerting_active_alerts 0
+grafana_alerting_alerts{state="alerting"} 11
+grafana_alerting_alerts{state="normal"} 0
+grafana_alerting_alerts_received_total{org="1",status="firing"} 25
+grafana_alerting_alerts_received_total{org="1",status="resolved"} 0
+
+Após o término da carga, a mesma consulta retornou alerting=0, normal=12 e os contadores de resolved aumentaram (ver 06-alertas-normal.metrics.txt). A configuração das quatro regras e o intervalo/for estão em k8s/grafana/alertas.yaml.

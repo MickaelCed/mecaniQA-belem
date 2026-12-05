@@ -1,0 +1,322 @@
+[
+  {
+    "query": "up{job=\"simulador\"}",
+    "result": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "10.244.0.13:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432426.994,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "10.244.0.19:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432426.994,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "10.244.0.18:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432426.994,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "10.244.0.17:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432426.994,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "10.244.0.20:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432426.994,
+              "1"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query": "rate(iot_leituras_erro_total{job=\"simulador\"}[1m])",
+    "result": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "10.244.0.13:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.098,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "10.244.0.19:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.098,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "10.244.0.18:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.098,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "10.244.0.17:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.098,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "10.244.0.20:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.098,
+              "0"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query": "rate(iot_leituras_sucesso_total{job=\"simulador\"}[1m])",
+    "result": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "10.244.0.13:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.111,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "10.244.0.19:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.111,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "10.244.0.18:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.111,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "10.244.0.17:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.111,
+              "0"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "10.244.0.20:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.111,
+              "0"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query": "process_cpu_seconds_total{job=\"simulador\"}",
+    "result": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "process_cpu_seconds_total",
+              "instance": "10.244.0.13:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.126,
+              "77.47999999999999"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "process_cpu_seconds_total",
+              "instance": "10.244.0.19:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.126,
+              "77.38"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "process_cpu_seconds_total",
+              "instance": "10.244.0.18:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.126,
+              "79.34"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "process_cpu_seconds_total",
+              "instance": "10.244.0.17:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.126,
+              "85.51"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "process_cpu_seconds_total",
+              "instance": "10.244.0.20:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.126,
+              "69.61"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query": "process_resident_memory_bytes{job=\"simulador\"}",
+    "result": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "process_resident_memory_bytes",
+              "instance": "10.244.0.13:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.139,
+              "26525696"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "process_resident_memory_bytes",
+              "instance": "10.244.0.19:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.139,
+              "26333184"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "process_resident_memory_bytes",
+              "instance": "10.244.0.18:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.139,
+              "26423296"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "process_resident_memory_bytes",
+              "instance": "10.244.0.17:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.139,
+              "26386432"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "process_resident_memory_bytes",
+              "instance": "10.244.0.20:8000",
+              "job": "simulador"
+            },
+            "value": [
+              1796432427.139,
+              "26509312"
+            ]
+          }
+        ]
+      }
+    }
+  }
+]
